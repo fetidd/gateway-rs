@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merchant Gateway Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Process Payment</h1>
+        <form id="paymentForm">
+            <div class="form-group">
+                <label for="merchantId">Merchant ID</label>
+                <input type="text" id="merchantId" name="merchantId" value="demo_merchant" required>
+            </div>
+            <div class="form-group">
+                <label for="amount">Amount (cents)</label>
+                <input type="number" id="amount" name="amount" value="1000" required>
+            </div>
+            <div class="form-group">
+                <label for="currency">Currency</label>
+                <input type="text" id="currency" name="currency" value="USD" required>
+            </div>
+            <div class="form-group">
+                <label for="cardNumber">Card Number</label>
+                <input type="text" id="cardNumber" name="cardNumber" placeholder="4... for HTTP, 5... for ISO, others for APACS" required>
+            </div>
+            <button type="submit">Pay</button>
+        </form>
+        <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

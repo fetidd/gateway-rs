@@ -1,0 +1,10 @@
+[workspace]
+members = [
+    "crates/common",
+    "crates/gateway",
+    "crates/bank-iso8583",
+    "crates/bank-apacs",
+    "crates/bank-http",
+    "crates/merchant-frontend",
+]
+resolver = "2"

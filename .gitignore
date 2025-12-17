@@ -1,0 +1,5 @@
+/target
+*.db
+*.log
+/logs
+/.pids
